@@ -1,0 +1,28 @@
+segment_id,system,error_type,severity,span,comment
+s001,marian,Style,minor,континентов,"В эталоне «материков»; «континентов» допустимо, но нарушает единообразие."
+s001,nllb,Style,minor,континентов,"В эталоне «материков»; «континентов» допустимо, но нарушает единообразие."
+s001,nllb,Linguistic/Grammar,minor,размещения,«размещения вещества» — калька settling; лучше «осаждения».
+s002,marian,Terminology,major,скалах,"Термин rocks = «породы», а не «скалы»; искажает геологический смысл."
+s002,marian,Accuracy/Mistranslation,minor,времени прибытия волн,Неточная передача wave arrival: «вступления волны».
+s003,marian,Terminology,major,Скалы,"rocks = «породы»; «скалы» — бытовое значение, не геологическое."
+s003,nllb,Terminology,major,Скалы,"rocks = «породы»; «скалы» — бытовое значение, не геологическое."
+s003,llm,Accuracy/Addition,minor,Пористые,"Добавлено «Пористые», которого нет в исходнике."
+s004,marian,Accuracy/Mistranslation,critical,диких костей,wildcats — поисковые скважины; «дикие кости» — полное искажение.
+s004,nllb,Accuracy/Mistranslation,critical,диких кошек,wildcats — поисковые скважины; «дикие кошки» — полное искажение.
+s004,llm,Accuracy/Omission,major,,"Опущены «геологических и сейсморазведочных работ», осталось только «геологоразведочных»."
+s006,marian,Terminology,major,Разрыв,"blowout = «выброс», а не «разрыв»; искажает термин."
+s006,nllb,Terminology,major,Взрыв,"blowout = «выброс», а не «взрыв»; искажает термин."
+s007,marian,Terminology,major,противоударным устройством,blowout preventer = «противовыбросовый превентор».
+s007,nllb,Terminology,major,предотвратителем взрыва,blowout preventer = «противовыбросовый превентор».
+s007,llm,Terminology,major,выбросоуловителем,blowout preventer = «противовыбросовый превентор».
+s008,marian,Terminology,major,головке корпуса,casing head = «обсадная головка».
+s008,nllb,Terminology,major,голове корпуса,casing head = «обсадная головка».
+s009,marian,Terminology,critical,Рождественская ёлка,Christmas tree = «фонтанная арматура»; буквальный перевод недопустим.
+s009,nllb,Terminology,critical,Рождественская елка,Christmas tree = «фонтанная арматура»; буквальный перевод недопустим.
+s010,nllb,Linguistic/Grammar,major,Направление бурения,Нарушено согласование: нужно «Направленное бурение».
+s010,marian,Style,minor,стратификации,Калька stratification; лучше «напластования».
+s011,marian,Accuracy/Mistranslation,critical,скапливаются,spudded = «бурятся»; «скапливаются» — искажение смысла.
+s011,nllb,Accuracy/Mistranslation,critical,зачисляются,spudded = «бурятся»; «зачисляются» — искажение смысла.
+s011,llm,Terminology,major,восполнения,"recover = «извлечения», а не «восполнения»; искажает термин."
+s012,marian,Terminology,major,масле,"oil в контексте = «нефть», а не «масло»."
+s012,nllb,Terminology,major,масле,"oil в контексте = «нефть», а не «масло»."
